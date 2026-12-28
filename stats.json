@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "at": "2026-12-28T11:34:53.229Z",
+  "plugins": {
+    "antumi.cnb": {
+      "downloads": 930,
+      "releasedAt": "2026-12-18T02:40:15Z"
+    },
+    "antumi.github": {
+      "downloads": 19178,
+      "releasedAt": "2026-12-28T02:47:02Z"
+    },
+    "antumi.gitlab": {
+      "downloads": 4987,
+      "releasedAt": "2026-12-18T02:40:00Z"
+    },
+    "antumi.hindsight": {
+      "downloads": 21,
+      "releasedAt": "2026-12-24T10:55:28Z"
+    },
+    "antumi.jira": {
+      "downloads": 5865,
+      "releasedAt": "2026-12-28T02:46:58Z"
+    },
+    "antumi.linear": {
+      "downloads": 2868,
+      "releasedAt": "2026-12-18T02:40:16Z"
+    },
+    "antumi.meegle": {
+      "downloads": 5963,
+      "releasedAt": "2026-12-18T02:40:19Z"
+    },
+    "antumi.mem0": {
+      "downloads": 20,
+      "releasedAt": "2026-12-24T10:53:56Z"
+    },
+    "antumi.office-viewer": {
+      "downloads": 57,
+      "releasedAt": "2026-12-24T15:54:16Z"
+    },
+    "antumi.tapd": {
+      "downloads": 2858,
+      "releasedAt": "2026-12-18T02:40:46Z"
+    },
+    "antumi.zentao": {
+      "downloads": 5209,
+      "releasedAt": "2026-12-18T02:40:37Z"
+    },
+    "cfeeling.gitea": {
+      "downloads": 16,
+      "releasedAt": "2026-12-21T16:47:27Z"
+    },
+    "ewk.doubao-checkin-click": {
+      "downloads": 19,
+      "releasedAt": "2026-12-25T10:29:03Z"
+    },
+    "ewk.doubao-checkin-protocol": {
+      "downloads": 27,
+      "releasedAt": "2026-12-25T10:29:08Z"
+    },
+    "forever999.thinking-translate": {
+      "downloads": 39,
+      "releasedAt": "2026-12-24T06:47:37Z"
+    },
+    "pixel-office.ai": {
+      "downloads": 173,
+      "releasedAt": "2026-12-25T10:30:09Z"
+    }
+  }
+}
